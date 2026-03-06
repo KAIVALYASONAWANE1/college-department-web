@@ -4,19 +4,19 @@ pipeline {
     stages {
         stage('Build') {
             steps {
-                echo "Building website"
+                echo 'Building website...'
             }
         }
 
         stage('Test') {
             steps {
-                echo "Testing website"
+                echo 'Testing website...'
             }
         }
 
         stage('Deploy') {
             steps {
-                echo "Deploying website"
+                echo 'Deploying website...'
             }
         }
     }
