@@ -1,0 +1,24 @@
+name: CI Pipeline
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  build:
+
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v3
+
+      - name: Show Project Files
+        run: ls
+
+      - name: Build Website
+        run: echo "Building Department Website"
+
+      - name: Test Website
+        run: echo "Testing Department Website"
